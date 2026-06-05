@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<!-- <body class="bg-gray-100 text-gray-900"> -->
+  <body class="top">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 text-white p-4 fixed w-full top-0 shadow-lg z-50">
+    <!-- <div class="container mx-auto flex justify-between items-center"> -->
+      <div class="container">
+      <h1 class="one px-10 font-bold">N Saikumar</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
+        <li><a href="#internship" class="hover:text-yellow-300">Internship</a></li>
+        <li><a href="#projects" class="hover:text-yellow-300">Projects</a></li>
+        <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex flex-col justify-center items-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white text-center px-6 pt-20 scroll-mt-20">
+    <img src="Sai personal.jpg" alt="">
+    <h2 class="text-4xl font-bold mb-4">Hi, I'm Sai Kumar 👋</h2>
+    <p class="max-w-lg text-lg mb-6">A passionate web developer who loves building responsive and interactive websites using HTML, CSS, and JavaScript.</p>
+    <a href="#internship" class="bg-yellow-400 text-black px-5 py-2 rounded-full font-semibold hover:bg-yellow-300 transition">View Internship</a>
+  </section>
+
+  <!-- Internship Section -->
+  <section id="internship" class="py-16 bg-white scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center text-gray-800 mb-2">Internship Experience</h3>
+      <p class="text-gray-500 text-center mb-12">Professional experience gained during my industrial training</p>
+      
+      <div class="bg-gradient-to-br from-slate-50 to-indigo-50/30 rounded-2xl border border-slate-100 shadow-xl p-8 md:p-12 transition-all duration-300 hover:shadow-2xl">
+        <!-- Header Info -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-gray-200">
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center text-white font-bold text-2xl shadow-md">
+              P
+            </div>
+            <div>
+              <h4 class="text-2xl font-bold text-gray-800">Software Development Intern</h4>
+              <p class="text-blue-700 font-semibold text-lg">Pranathi Software Services Private Limited</p>
+            </div>
+          </div>
+          <div class="text-left md:text-right">
+            <span class="inline-block bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full mb-2">
+              June 2026
+            </span>
+            <p class="text-gray-500 text-sm">Hyderabad, India</p>
+          </div>
+        </div>
+
+        <!-- Internship Details -->
+        <div class="mt-8 grid md:grid-cols-2 gap-8">
+          <!-- Digi Suite Project -->
+          <div class="bg-white rounded-xl p-6 border border-slate-100 shadow-sm hover:border-blue-200 transition-colors">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="p-2 bg-indigo-50 text-indigo-600 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                </svg>
+              </span>
+              <h5 class="text-xl font-bold text-gray-800">Digi Suite — Client Portal</h5>
+            </div>
+            <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+              Major contribution was actively participating in the development and enhancement of the Reports Page and other application modules.
+            </p>
+            <ul class="space-y-2.5 text-gray-600 text-sm mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>API Development:</strong> Developed and integrated REST APIs using Django framework.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Reporting Features:</strong> Implemented and improved PDF export functionality and optimized data presentation.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Performance Optimization:</strong> Resolved application bugs, optimized frontend/backend performance, and enhanced usability.</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">Django</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">REST APIs</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">Python</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">Frontend</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">Backend</span>
+            </div>
+          </div>
+
+          <!-- VMS Project -->
+          <div class="bg-white rounded-xl p-6 border border-slate-100 shadow-sm hover:border-blue-200 transition-colors">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="p-2 bg-blue-50 text-blue-600 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+              </span>
+              <h5 class="text-xl font-bold text-gray-800">VMS — Visitor Management System</h5>
+            </div>
+            <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+              Developed a sample Visitor Management System project under the guidance of the Team Lead, ensuring complete feature coverage and validation.
+            </p>
+            <ul class="space-y-2.5 text-gray-600 text-sm mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Development:</strong> Collaborated on frontend/backend activities to build the core modules.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Testing & QA:</strong> Performed API testing, UI testing, and bug verification to ensure quality.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Validation:</strong> Completed testing and validation across both the Agency and Admin portals.</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">API Testing</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">UI Testing</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">Quality Assurance</span>
+              <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded">Admin Portals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 bg-gray-200 scroll-mt-20">
+    <!-- <div class="container mx-auto text-center"> -->
+    <div class="container-one">
+      <h3 class="text-3xl font-bold mb-8">My Projects</h3>
+      <div class="projects">
+      <div class="academic">
+        <h4 class="text-3xl font-bold mb-8">Academic Projects<br>Using Python & ML</h4>
+      <div class="grid md:grid-cols-2 gap-8 px-6">
+        <!-- Project Card -->
+        <div class="bg-white shadow-lg rounded-lg p-5">
+          <img src="port1.jpg" alt="Project 1" class="rounded-lg mb-4 ml-10">
+          <h4 class="text-xl font-semibold mb-2">Mini Project</h4>
+          <p class="text-gray-600">ARTIFICIAL INTELLIGENCE FOR ANOMALY CLASSIFI-CATION IN SMART HOME SECURITY</p>
+          <h4 class="underline underline-dashed font-semibold text-gray-700 mb-2">Algorithms Used</h4>
+          <p class="text-red-500">1.Naive Bayes Classifier<br>(Existing Methodology)</p>
+          <p class="text-blue-500">2.Extra Tree Classifier<br>(Proposed Methodology)</p>
+          <!-- <p><link rel="stylesheet" href="https://1drv.ms/p/c/8b84073b3bf087fc/Eabx2Kzx6V1GubcTzLxaI0EB8NeevCBQirDWnuifxeHc-Q?e=Zsp2Z6"></p> -->
+          <div class="mt-4">
+            <span class="font-semibold text-gray-700">Project File: </span>
+            <a href="https://1drv.ms/w/c/8b84073b3bf087fc/ERYnuupjI2xDqBEPO-G3qbgB9ytY-kzv5-WpBZBaByBjSA?e=COBnVb" class="text-blue-600 hover:text-blue-800 underline font-medium transition">
+              Open File
+            </a>
+          </div>
+
+        </div>
+        <div class="bg-white shadow-lg rounded-lg p-5">
+          <img src="port2.jpg" alt="Project 2" class="rounded-lg mb-4 ml-10">
+          <h4 class="text-xl font-semibold mb-2">Major Project</h4>
+          <p class="text-gray-600">ENHANCING WIRELESS SENSOR NETWORK SWITH MODIFIED SDN FOR DYNAMIC LOAD BALANCING AND MULTIPATH ROUTING</p>
+          <h4 class="underline underline-dashed font-semibold text-gray-700 mb-2">Algorithms Used</h4>
+          <p class="text-red-500">1.Random Routing<br>(Existing Methodology)</p>
+          <p class="text-blue-500">2.Dijkstra's Algorithm(Shortest Path Algorithm)<br>(Proposed Methodology)</p>
+          <!-- <p><link rel="stylesheet" href="https://1drv.ms/p/c/8b84073b3bf087fc/Eabx2Kzx6V1GubcTzLxaI0EB8NeevCBQirDWnuifxeHc-Q?e=Zsp2Z6"></p> -->
+          <div class="mt-4">
+            <span class="font-semibold text-gray-700">Project File: </span>
+            <a href="https://1drv.ms/b/c/8b84073b3bf087fc/EUEToDGpEDJOsPHCLdVdu7kBJL8qbBBGTUg0ZbCZcuGBjA?e=zRuve0" class="text-blue-600 hover:text-blue-800 underline font-medium transition">
+              Open File
+            </a>
+          </div>
+        </div>
+        </div>
+        </div>
+        <div class="personal">
+          <h3 class="text-3xl font-bold my-8">Projects</h3>
+          <div class="grid md:grid-cols-3 gap-8 px-6">
+          <!-- <div class="flex"> -->
+        <div class="bg-white shadow-lg rounded-lg p-5 mr-6 ml-10">
+          <img src="Web1.png" alt="Project 3" class="rounded-lg mb-4" style="height: 200px;" width="350px">
+          <h4 class="text-xl font-semibold mb-2">Simple Template</h4>
+          <p class="text-gray-600">Using HTML & CSS<br>It is basic and My First Template while learning</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg p-5 mr-6 ">
+          <img src="port3.jpg" alt="Project 3" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">Project Three</h4>
+          <p class="text-gray-600">A sample JavaScript-based project placeholder.</p>
+        <!-- </div> -->
+        </div>
+        <div class="bg-white shadow-lg rounded-lg p-5 mr-6 ml-10">
+          <img src="Web1.png" alt="Project 3" class="rounded-lg mb-4" style="height: 200px;" width="350px">
+          <h4 class="text-xl font-semibold mb-2">Project Three</h4>
+          <p class="text-gray-600">A sample JavaScript-based project placeholder.</p>
+        </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-white scroll-mt-20">
+    <div class="container-one mx-auto text-center px-6">
+      <h3 class="text-3xl font-bold mb-8">Contact Me</h3>
+      
+      <!-- Direct Contact Details -->
+      <div class="max-w-md mx-auto bg-gradient-to-br from-slate-50 to-blue-50/50 p-8 rounded-2xl border border-slate-100 shadow-lg mb-8">
+        <div class="space-y-6 text-left">
+          <!-- Email -->
+          <div class="flex items-center gap-4 p-3 bg-white rounded-xl shadow-sm border border-slate-50 hover:border-blue-100 transition-all">
+            <div class="p-3 bg-blue-50 text-blue-600 rounded-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 font-semibold uppercase tracking-wider">Email Me</p>
+              <a href="mailto:sainaykoti@gmail.com" class="text-lg font-bold text-gray-800 hover:text-blue-600 transition-colors">
+                sainaykoti@gmail.com
+              </a>
+            </div>
+          </div>
+          
+          <!-- Phone -->
+          <div class="flex items-center gap-4 p-3 bg-white rounded-xl shadow-sm border border-slate-50 hover:border-blue-100 transition-all">
+            <div class="p-3 bg-indigo-50 text-indigo-600 rounded-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 font-semibold uppercase tracking-wider">Call Me</p>
+              <a href="tel:9701174054" class="text-lg font-bold text-gray-800 hover:text-indigo-600 transition-colors">
+                +91 9701174054
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Commented Contact Form
+      <form id="contactForm" class="max-w-lg mx-auto bg-gray-50 p-6 rounded-lg shadow-md">
+        <div class="mb-4 text-left">
+          <label for="name" class="block text-gray-700 font-semibold mb-2">Name</label>
+          <input type="text" id="name" class="w-full p-2 border rounded" placeholder="Your name">
+        </div>
+        <div class="mb-4 text-left">
+          <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+          <input type="email" id="email" class="w-full p-2 border rounded" placeholder="Your email">
+        </div>
+        <div class="mb-4 text-left">
+          <label for="message" class="block text-gray-700 font-semibold mb-2">Message</label>
+          <textarea id="message" rows="4" class="w-full p-2 border rounded" placeholder="Your message"></textarea>
+        </div>
+        <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-500 transition">Send Message</button>
+      </form>
+      <p id="formMessage" class="mt-4 text-green-600 font-semibold hidden">Form submitted successfully!</p>
+      -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-700 text-white py-4 text-center">
+    <p>&copy; 2025 Sai Kumar. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

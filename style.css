@@ -1,0 +1,25 @@
+html {
+  scroll-behavior: smooth;
+}
+#home img{
+  width: 200px;
+  height: 250px;
+  border-radius: 25%;
+}
+.container{
+  display: flex;
+  justify-content: space-between;
+ 
+
+}
+.container-one{
+  text-align: center;
+}
+.projects{
+  display: grid;
+  /* justify-content: space-between; */
+
+}
+/* .academic{
+  display: flex;
+} */
